@@ -11,7 +11,7 @@ let products = [
     { id: 8, name: "Sunglasses", category: "Fashion", price: 200, stock: 0, imgUrl: 'https://tse4.mm.bing.net/th/id/OIP.i3MsLogmPaljIpsBmwhmPAHaDt?w=1200&h=600&rs=1&pid=ImgDetMain&o=7&rm=3' },
     { id: 9, name: "Tablet", category: "Electronics", price: 40000, stock: 4, imgUrl: 'https://www.fastfixprorepair.com/images/tablet.jpg' },
     { id: 10, name: "Jacket", category: "Fashion", price: 5000, stock: 3, imgUrl: 'https://cdn-image.tracksmith.com/1668356230-fall20-turnover-tight-detail_for_web.png?auto=format,compress&crop=faces&dpr=2&fit=crop&h=512&w=768' },
-    { id: 11, name: "Camera", category: "Electronics", price: 20000, stock: 10, imgUrl: 'https://www.adorama.com/alc/wp-content/uploads/2013/06/shutterstock_265767206-825x465.jpg'
+    { id: 11, name: "Camera", category: "Electronics", price: 20000, stock: 10, imgUrl: 'https://spacecoastdaily.com/wp-content/uploads/2023/02/camera.jpg'
     }
 
 ];
